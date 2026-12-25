@@ -6,6 +6,15 @@
 
 ## How to Run
 
+### Project
+For HTTPS: 
+``git clone https://github.com/self-reliantkid/dcit201-assignment1-java-22490587.git``
+
+For SSH: ``git clone git@github.com:self-reliantkid/dcit201-assignment1-java-22490587.git``
+
+and then,
+``cd dcit201-assignment1-java-22490587``
+
 ### Question 1
 ```
 cd q1-encapsulation
@@ -25,6 +34,13 @@ java VehicleTest
 cd q3-polymorphism
 javac *.java
 java PayrollTest
+```
+
+### Question 4
+```
+cd q4-abstraction
+javac *.java
+java NotificationTest
 ```
 
 
@@ -77,6 +93,36 @@ Hannah sold 23455.0 worth of items.
 Sam is on a fixed amount.
 ```
 
+### Question 4
+```
+Channel: SMS
+Recipient: 0246778991
+Message: Hello
+Cost: 0.05
+
+Channel: Email
+Recipient: del@gmail.com
+Message: Glad to reach you
+Cost: 0.0
+
+Channel: Push
+Recipient: tok_234678954
+Message: This is a test push notificati...
+Cost: 0.0
+
+Couldn't send message
+
+Channel: SMS
+Recipient: 0256793891
+Message: Write an abstract class Notifi...
+Cost: 0.45
+
+Total cost: 0.5
+SMS to 0246778991 scheduled for 25/12/2026 23:03
+Email to del@gmail.com scheduled for 25/12/2026 23:03
+SMS to 0256793891 scheduled for 25/12/2026 23:03
+```
+
 
 
 ## Answers to _"In Your README"_
@@ -103,25 +149,34 @@ An attacker can see the `balance` of a user without having to enter a pin and ca
 java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
   overridden method is final
 ```
-The getRegistrationNumber() method in the Vehicle class is final and cannot be overridden in the subclass Taxi. 
+The `getRegistrationNumber()` method in the `Vehicle` class is final and cannot be overridden in the subclass Taxi. 
 
 
 ### Question 3
-**Compile-time polymorphism:** The two calculateBonus() methods in the Payroll class
+**Compile-time polymorphism:** The two `calculateBonus()` methods in the `Payroll` class
 
-**Run-time polymorphism:** toString(), calculatePay() and getRole() used across the other classes.
+**Run-time polymorphism:** `toString()`, `calculatePay()` and `getRole()` used across the other classes.
 
-Each employee object prints the correct role due to dynamic method dispatch. This occurs when the method is run from the object and not the type of the variable (Employee).
+Each employee object prints the correct role due to dynamic method dispatch. This occurs when the method is run from the object and not the type of the variable (`Employee`).
 
+
+### Question 4
+```
+java: Notification is abstract; cannot be instantiated
+```
+Abstract classes hold implementation details and cannot be used to create objects because some of its methods have no body.
+
+`Notification` is an abstract class because all the three classes share essential methods, but `Schedulable` is an interface because only `SmsNotification` and `EmailNotification` need to be scheduled.
 
 
 ## Usage of AI tools
 ### AI Overview (from Google Search) 
-- I used it as a means to figure out of thrown exception was expected to carry a mandatory message.
+- I used it as a means to figure out if a thrown exception was expected to carry a mandatory message.
 I found out that it wasn't required.
 - I also used it to get the syntax for a foreach loop in Java.
+- I used it to find the syntax for `List` and `ArrayList`.
 
 ### Claude
 - To review my code and spot bugs.
 - Explain concepts such as `matches()` and `substring()`.
-- To understand compile time polymorphism and run time polymorphism.
+- To understand compile-time polymorphism and run-time polymorphism.
