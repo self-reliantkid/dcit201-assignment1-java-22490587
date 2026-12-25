@@ -19,6 +19,7 @@ public class NotificationService {
             if (notif.isValidRecipient()) {
                 totalCost += notif.getCost();
             }
+            System.out.println();
         }
         return totalCost;
     }
